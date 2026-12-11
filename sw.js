@@ -1,5 +1,5 @@
 /* My Orange replica — offline cache. Bump CACHE when index.html changes. */
-const CACHE = 'myorange-v2';
+const CACHE = 'myorange-v3';
 const ASSETS = [
   './',
   './index.html',

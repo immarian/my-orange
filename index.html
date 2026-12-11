@@ -783,11 +783,11 @@ html[data-theme="dark"] .map{background:
 .htmlview{min-height:0}
 .msg-screen .conv-scroll{overscroll-behavior:contain}
 .msg-screen .thread-scroll{overscroll-behavior:contain}
-@media (max-width:520px){
+@media (max-width:520px), (hover:none), (pointer:coarse){
   .thread{padding-top:env(safe-area-inset-top,0px);padding-bottom:max(20px,env(safe-area-inset-bottom))}
 }
 /* ---------- responsive ---------- */
-@media (max-width:520px){
+@media (max-width:520px), (hover:none), (pointer:coarse){
   body{background:var(--bg)}
   .stage{padding:0;display:block;min-height:100dvh}
   .device{width:100vw;height:100dvh;max-height:none;border-radius:0;box-shadow:none}
